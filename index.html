@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priyanshu Khatick | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div class="loader">
+      <div class="loader-planet"></div>
+      <div class="loader-ring"></div>
+      <p class="loader-text">Launching into orbit...</p>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Aurora Background -->
+    <div class="aurora"></div>
+
+    <!-- Galaxies Background -->
+    <div class="galaxies">
+      <div class="galaxy galaxy-1"></div>
+      <div class="galaxy galaxy-2"></div>
+      <div class="galaxy galaxy-3"></div>
+    </div>
+
+    <!-- Nebulas -->
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+
+    <!-- Distant Stars Clusters -->
+    <div class="star-cluster cluster-1"></div>
+    <div class="star-cluster cluster-2"></div>
+    <div class="star-cluster cluster-3"></div>
+    <div class="star-cluster cluster-4"></div>
+    <div class="star-cluster cluster-5"></div>
+    <div class="star-cluster cluster-6"></div>
+
+    <!-- Stars Background -->
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>
+
+    <!-- Shooting Stars -->
+    <div class="shooting-stars">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <ul class="nav-links">
+          <li>
+            <a href="#home" data-text="Home"><span>Home</span></a>
+          </li>
+          <li>
+            <a href="#about" data-text="About"><span>About</span></a>
+          </li>
+          <li>
+            <a href="#skills" data-text="Skills"><span>Skills</span></a>
+          </li>
+          <li>
+            <a href="#projects" data-text="Projects"><span>Projects</span></a>
+          </li>
+          <li>
+            <a href="#experience" data-text="Experience"
+              ><span>Experience</span></a
+            >
+          </li>
+          <li>
+            <a href="#contact" data-text="Contact"><span>Contact</span></a>
+          </li>
+        </ul>
+        <div class="nav-indicator"></div>
+      </div>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="solar-system">
+        <div class="sun"></div>
+        <div class="orbit orbit-1"><div class="planet planet-1"></div></div>
+        <div class="orbit orbit-2"><div class="planet planet-2"></div></div>
+        <div class="orbit orbit-3"><div class="planet planet-3"></div></div>
+      </div>
+      <div class="hero-content">
+        <p class="greeting">Hello, I'm</p>
+        <h1 class="glowing-text glitch" data-text="Priyanshu Khatick">
+          Priyanshu Khatick
+        </h1>
+        <p class="tagline">
+          <span class="typewriter"></span>
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Universe</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/quickarabica/" target="_blank"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a href="mailto:khatick.priyanshu2003@gmail.com"
+            ><i class="fas fa-envelope"></i
+          ></a>
+          <a href="tel:+91-8697044384"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll to Explore</span>
+        <div class="mouse"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="section-header">
+        <h2><span class="planet-marker">🌍</span><br />My Origin Story</h2>
+      </div>
+      <div class="about-content">
+        <div class="about-image">
+          <div class="astronaut">
+            <div class="astronaut-helmet">👨‍🚀</div>
+          </div>
+          <div class="orbit-ring"></div>
+        </div>
+        <div class="about-text">
+          <p>
+            I'm a BTech Computer Science student at
+            <strong>Indian Institute Information Technology Kalyani</strong>
+            (2022-2026), passionate about building innovative solutions that
+            bridge the gap between cutting-edge technology and real-world
+            applications.
+          </p>
+          <p>
+            My journey spans from Quantum Machine Learning to Full-Stack
+            Development, always seeking new frontiers in technology.
+          </p>
+          <div class="about-details">
+            <div class="detail">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Kolkata, India</span>
+            </div>
+            <div class="detail">
+              <i class="fas fa-language"></i>
+              <span>Hindi, English, Bengali</span>
+            </div>
+            <div class="detail">
+              <i class="fas fa-graduation-cap"></i>
+              <span>CGPA: 8.58/10</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section id="education" class="education">
+      <div class="section-header">
+        <h2><span class="planet-marker">🎓</span>My Academic Journey</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="planet-badge">🚀</div>
+          </div>
+          <div class="timeline-content">
+            <h3>BTech in Computer Science</h3>
+            <h4>Indian Institute Information Technology Kalyani</h4>
+            <span class="year">2022 - 2026</span>
+            <p>CGPA: 8.58/10</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="planet-badge">🌟</div>
+          </div>
+          <div class="timeline-content">
+            <h3>Class 12 (ISC)</h3>
+            <h4>Calcutta Boys' School, Kolkata</h4>
+            <span class="year">2022</span>
+            <p>Percentage: 89%</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="planet-badge">⭐</div>
+          </div>
+          <div class="timeline-content">
+            <h3>Class 10 (ICSE)</h3>
+            <h4>Calcutta Boys' School, Kolkata</h4>
+            <span class="year">2020</span>
+            <p>Percentage: 89%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="section-header">
+        <h2><span class="planet-marker">⚡</span>Technologies in My Orbit</h2>
+      </div>
+      <div class="skills-container">
+        <div class="skill-category">
+          <div class="category-header">
+            <i class="fas fa-code"></i>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="category-header">
+            <i class="fas fa-globe"></i>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Streamlit</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Flask</span>
+            <span class="skill-tag">Express.js</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="category-header">
+            <i class="fas fa-database"></i>
+            <h3>Database</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">MySQL</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="category-header">
+            <i class="fas fa-brain"></i>
+            <h3>ML & AI</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">scikit-learn</span>
+            <span class="skill-tag">Keras</span>
+            <span class="skill-tag">OpenCV</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="category-header">
+            <i class="fas fa-chart-line"></i>
+            <h3>Data Science</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">pandas</span>
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Matplotlib</span>
+            <span class="skill-tag">Jupyter</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="category-header">
+            <i class="fas fa-cloud"></i>
+            <h3>Cloud & Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">IntelliJ IDEA</span>
+            <span class="skill-tag">PyCharm</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="section-header">
+        <h2><span class="planet-marker">🛸</span> Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-planet">🔬</div>
+          <div class="project-content">
+            <span class="project-date">January 2025 - May 2025</span>
+            <h3>Crop Predictor using Quantum Machine Learning</h3>
+            <div class="tech-stack">
+              <span>Qiskit</span>
+              <span>PennyLane</span>
+              <span>scikit-learn</span>
+              <span>pandas</span>
+              <span>Streamlit</span>
+              <span>PyTorch</span>
+            </div>
+            <p>
+              Research paper accepted at <strong>QUANTUMKOL2025</strong>, JIS
+              University. Built a web-based crop recommendation system comparing
+              quantum vs classical ML. QkNN achieved 89.11% accuracy, VQC
+              reached 85.68%, QNN attained 87.45% vs CNN baseline (83.13%).
+            </p>
+            <div class="project-links">
+              <a
+                href="https://qropred.streamlit.app"
+                target="_blank"
+                class="project-btn"
+              >
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-planet">🌾</div>
+          <div class="project-content">
+            <span class="project-date">August 2024 - November 2024</span>
+            <h3>Agricultural Question Answering Model</h3>
+            <div class="tech-stack">
+              <span>LangChain</span>
+              <span>Ollama</span>
+              <span>transformers</span>
+              <span>PyTorch</span>
+              <span>NetworkX</span>
+              <span>RDFLib</span>
+            </div>
+            <p>
+              Full-stack application transforming agricultural CSV data into
+              knowledge graphs with multiple LLMs integration. Enables farmers
+              to query complex agricultural relationships through graph-based
+              representation.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/quickarabica/MultiLLM_Agri"
+                target="_blank"
+                class="project-btn"
+              >
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <div class="project-planet">🐛</div>
+          <div class="project-content">
+            <span class="project-date">September 2025 - October 2025</span>
+            <h3>DoctorBug – Technical Bug Assistance Chatbot</h3>
+            <div class="tech-stack">
+              <span>React.js</span>
+              <span>Flask</span>
+              <span>Python</span>
+              <span>MySQL</span>
+              <span>REST API</span>
+            </div>
+            <p>
+              Mini full-stack application featuring a technical chatbot
+              assistant to help developers diagnose and manage software bugs
+              with responsive frontend for interacting with the assistant.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/quickarabica/Bug-tracker"
+                target="_blank"
+                class="project-btn"
+              >
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card">
+          <div class="project-planet">🦁</div>
+          <div class="project-content">
+            <span class="project-date">Personal Project</span>
+            <h3>Wildlife Education Portal: Indian Species</h3>
+            <div class="tech-stack">
+              <span>HTML/CSS</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MongoDB</span>
+              <span>Bootstrap</span>
+            </div>
+            <p>
+              Interactive web portal raising awareness about Indian wildlife
+              conservation. Features exploration of wildlife species, endangered
+              animals, protected national parks with geospatial visualization.
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/quickarabica/"
+                target="_blank"
+                class="project-btn"
+              >
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+          <div class="project-glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+      <div class="section-header">
+        <h2><span class="planet-marker">🏆</span> Experience</h2>
+      </div>
+      <div class="experience-cards">
+        <div class="exp-card">
+          <div class="exp-icon">🎯</div>
+          <h3>Hackathon Participation: Status Code 1</h3>
+          <p>
+            Participated in the Status Code 1 hackathon (36 hour hackathon),
+            collaborating in a team to build innovative solutions under tight
+            deadlines.
+          </p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">🎪</div>
+          <h3>Hackathon Organisation: Status Code 2</h3>
+          <p>
+            Contributed to organizing the Status Code 2 hackathon event, helping
+            manage and coordinate the hackathon activities.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="section-header">
+        <h2><span class="planet-marker">📡</span>Send a Signal</h2>
+      </div>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Let's Connect Across the Galaxy</h3>
+          <p>
+            Ready to collaborate on your next mission? Send me a transmission!
+          </p>
+          <div class="contact-details">
+            <a
+              href="mailto:khatick.priyanshu2003@gmail.com"
+              class="contact-item"
+            >
+              <i class="fas fa-envelope"></i>
+              <span>khatick.priyanshu2003@gmail.com</span>
+            </a>
+            <a href="tel:+91-8697044384" class="contact-item">
+              <i class="fas fa-phone"></i>
+              <span>+91-8697044384</span>
+            </a>
+            <a
+              href="https://github.com/quickarabica/"
+              target="_blank"
+              class="contact-item"
+            >
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/priyanshu-khatick-5a1205264/"
+              target="_blank"
+              class="contact-item"
+            >
+              <i class="fab fa-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" required />
+            <label for="name">Your Name</label>
+            <span class="focus-border"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" required />
+            <label for="email">Your Email</label>
+            <span class="focus-border"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" required></textarea>
+            <label for="message">Your Message</label>
+            <span class="focus-border"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Launch Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <p>
+          Designed & Built by <span class="highlight">Priyanshu Khatick</span>
+        </p>
+        <p class="copyright">© 2026 | Exploring the Digital Universe</p>
+      </div>
+      <div class="rocket">🚀</div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+      <i class="fas fa-rocket"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
